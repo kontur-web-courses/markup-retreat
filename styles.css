@@ -1,1 +1,16 @@
-/* Пиши стили тут */
+.stars {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+}
+
+.star {
+    display: inline-block;
+    width: 200px;
+    height: 200px;
+}
+
+.stars .star:hover,
+.stars .star:hover ~ .star {
+    background-image: url('img/star.svg');
+}
