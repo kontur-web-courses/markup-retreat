@@ -1,1 +1,22 @@
-/* Пиши стили тут */
+.star {
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.star input[type="radio"] {
+    display: none;
+}
+
+.star label {
+    cursor: pointer;
+    width: 30px;
+    height: 30px;
+    background-image: url('img/star-empty.svg');
+    background-size: cover;
+    display: inline-block;
+}
+
+.star label:hover,
+.star label:hover ~ label {
+    background-image: url('img/star.svg');
+}
