@@ -1,1 +1,82 @@
-/* Пиши стили тут */
+.black1,
+.black2,
+.black3,
+.black4,
+.black5 {
+  position: absolute;
+  color: black;
+  font-size: 41px;
+  line-height: 41px;
+  z-index: -1;
+}
+
+
+.black1 {
+  left: 613px;
+  top: 3px;
+}
+
+.black1:before,
+.black2:before,
+.black3:before,
+.black4:before,
+.black5:before {
+  content: '★';
+}
+
+.black2{
+  left: 655px;
+  top: 3px;
+}
+
+.black3{
+  left: 697px;
+  top: 3px;
+}
+
+.black4{
+  left: 739px;
+  top: 3px;
+}
+
+.black5{
+  left: 781px;
+  top: 3px;
+}
+
+
+.rating-area {
+  overflow: hidden;
+  width: 265px;
+  margin: 0 auto;
+}
+.rating-area:not(:checked) > input {
+  display: none;
+}
+.rating-area:not(:checked) > label {
+  float: right;
+  width: 42px;
+  padding: 0;
+  cursor: pointer;
+  font-size: 32px;
+  line-height: 32px;
+  color: white;
+}
+.rating-area:not(:checked) > label:before {
+  content: '★';
+}
+
+.rating-area > input:checked ~ label {
+  color: gold;
+}
+.rating-area:not(:checked) > label:hover,
+.rating-area:not(:checked) > label:hover ~ label {
+  color: gold;
+}
+.rating-area > input:checked + label:hover,
+.rating-area > input:checked + label:hover ~ label,
+.rating-area > input:checked ~ label:hover,
+.rating-area > input:checked ~ label:hover ~ label,
+.rating-area > label:hover ~ input:checked ~ label {
+  color: gold;
+}
