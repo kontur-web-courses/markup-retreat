@@ -1,13 +1,18 @@
-.star {
+.container {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.rate {
     display: flex;
     flex-direction: row-reverse;
 }
 
-.star input[type="radio"] {
+.rate input[type="radio"] {
     display: none;
 }
 
-.star label {
+.rate label {
     cursor: pointer;
     width: 30px;
     height: 30px;
@@ -16,7 +21,7 @@
     display: inline-block;
 }
 
-.star label:hover,
-.star label:hover ~ label {
+.rate label:hover,
+.rate label:hover ~ label {
     background-image: url('img/star.svg');
 }
