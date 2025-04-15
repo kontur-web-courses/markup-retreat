@@ -1,1 +1,18 @@
 /* Пиши стили тут */
+.star {
+    width: 50px;
+    height: 50px;
+    background-image: url('img/star-empty.svg');
+    margin: 10px;
+    appearance: none;
+}
+
+.main-container {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+}
+
+.star:checked, .star:checked ~ *{
+    background-image: url('img/star.svg');  
+}
