@@ -1,1 +1,26 @@
-/* Пиши стили тут */
+.wrapper {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+}
+
+.wrapper input {
+    display: none;
+}
+
+.wrapper label {
+    width: 200px;
+    height: 200px;
+    cursor: pointer;
+    background-image: url('img/star-empty.png');
+    background-size: cover;
+}
+
+.wrapper input:checked ~ label {
+    background-image: url('img/star.png');
+}
+
+.wrapper label:hover,
+.wrapper label:hover ~ label {
+    background-image: url('img/star.png');
+}
