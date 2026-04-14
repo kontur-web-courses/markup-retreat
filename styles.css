@@ -1,16 +1,18 @@
 /* Пиши стили тут */
+.star-wrapper{
+    display: flex;
+    flex-direction: row-reverse;
+}
+
 .star{
     height : 40px;
     width : 40px;
     background-image: url('img/star-empty.png');
     transition: background-image 0.3s ease-in-out;
     background-size: cover;
-    display: inline flow-root;
 }
 
-.star:hover{
-    height : 40px;
-    width : 40px;
+.star:hover,
+.star:hover ~ .star {
     background-image: url('img/star.png');
-    display: inline flow-root;
 }
