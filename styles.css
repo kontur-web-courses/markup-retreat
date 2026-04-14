@@ -14,7 +14,7 @@
     width: 40px;
     height: 40px;
     cursor: pointer;
-    background: url("./img/star-empty.svg") center / contain no-repeat;
+    background: url("./img/star-empty.svg");
 }
 
 .rating label:hover,
