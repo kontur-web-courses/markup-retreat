@@ -1,1 +1,25 @@
 /* Пиши стили тут */
+.star-wrapper{
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.star-wrapper input{
+    display: none;
+}
+.star{
+    height : 40px;
+    width : 40px;
+    background-image: url('img/star-empty.png');
+    transition: background-image 0.3s ease-in-out;
+    background-size: cover;
+}
+
+.star:hover,
+.star:hover ~ .star {
+    background-image: url('img/star.png');
+}
+
+.star-wrapper input:checked ~ label {
+    background-image: url('img/star.png');
+}
