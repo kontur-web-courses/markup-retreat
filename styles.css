@@ -4,6 +4,9 @@
     flex-direction: row-reverse;
 }
 
+.star-wrapper input{
+    display: none;
+}
 .star{
     height : 40px;
     width : 40px;
@@ -14,5 +17,9 @@
 
 .star:hover,
 .star:hover ~ .star {
+    background-image: url('img/star.png');
+}
+
+.star-wrapper input:checked ~ label {
     background-image: url('img/star.png');
 }
