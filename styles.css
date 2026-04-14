@@ -1,1 +1,43 @@
-/* Пиши стили тут */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background-color: #fff;
+}
+
+.rating {
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 10px;
+}
+
+.rating input {
+  display: none;
+}
+
+.star {
+  display: inline-block;
+  width: 80px;
+  height: 80px;
+  background-image: url('img/star-empty.svg');
+  background-size: contain;
+  background-repeat: no-repeat;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.rating input:checked~.star {
+  background-image: url('img/star.svg');
+}
+
+.rating:hover .star {
+  background-image: url('img/star-empty.svg');
+}
+
+.rating .star:hover,
+.rating .star:hover~.star {
+  background-image: url('img/star.svg');
+  transform: scale(1.1);
+}
