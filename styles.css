@@ -1,1 +1,39 @@
-/* Пиши стили тут */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #ffffff;
+}
+
+.star-rating {
+  display: inline-flex;
+}
+
+.star {
+  border: 0;
+  background: transparent;
+  font-size: 60px;
+  cursor: pointer;
+  color: #ffffff;
+  -webkit-text-stroke: 2px #000000;
+  padding: 0 5px;
+  transition: color 0.2s ease-in-out;
+}
+
+.star.is-active {
+  color: #ffd700;
+}
+
+.star:focus-visible {
+  outline: 2px solid #000000;
+  outline-offset: 4px;
+}
