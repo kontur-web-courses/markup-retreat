@@ -1,1 +1,22 @@
-/* Пиши стили тут */
+.stars {
+    display: flex;
+    gap: 12px;
+    flex-direction: row-reverse;
+    justify-content: center;
+    font-size: 70px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.star {
+    color: #ddd;
+}
+
+.stars label:hover,
+.stars label:hover ~ label {
+    color: #ffd700;
+}
+
+.stars input:checked ~ label {
+    color: #ffd700;
+}
