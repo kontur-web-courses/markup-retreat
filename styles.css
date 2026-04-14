@@ -1,1 +1,27 @@
-/* Пиши стили тут */
+.rating {
+    display: inline-flex;
+    flex-direction: row-reverse;
+    gap: 8px;
+}
+
+.rating input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.rating label {
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    background: url("./img/star-empty.svg") center / contain no-repeat;
+}
+
+.rating label:hover,
+.rating label:hover ~ label {
+    background-image: url("./img/star.svg");
+}
+
+.rating input:checked ~ label {
+    background-image: url("./img/star.svg");
+}
