@@ -1,1 +1,26 @@
-/* Пиши стили тут */
+.container {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: start;
+}
+
+.star1 {
+    width: 100px; height: 100px;
+    background-image: url("img/star-empty.png");
+    background-size: contain;
+}
+
+
+input[type="radio"] {
+    display: none;
+}
+
+input[type="radio"]:checked + .star1,
+label:has(input:checked) ~ label .star1 {
+    background-image: url("img/star.png");
+}
+
+label:hover .star1,
+label:hover ~ label .star1 {
+    background-image: url("img/star.png") ;
+}
