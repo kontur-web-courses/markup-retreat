@@ -1,1 +1,28 @@
-/* Пиши стили тут */
+.rating {
+  display: flex;
+  gap: 6px;
+}
+
+.star {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+}
+
+.star img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.star .fill {
+  z-index: 0;
+  opacity: 0;
+}
+
+.star .base {
+  z-index: 1;
+}
