@@ -1,1 +1,21 @@
-/* Пиши стили тут */
+.wrapper {
+    position: relative;
+}
+
+.container_empty {
+    position: absolute;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.container {
+    position: absolute;
+}
+
+.container img {
+    visibility: hidden;
+}
+
+.container:hover img {
+    visibility: visible;
+}
